@@ -1,0 +1,2 @@
+# dyatim-infor
+tugas informatika
